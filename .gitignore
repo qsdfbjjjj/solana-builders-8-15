@@ -1,0 +1,13 @@
+keys/
+**/node_modules
+**/target
+**/dist
+*.log
+*.so.deployed
+/run.sh
+/finish.sh
+/package.json
+/package-lock.json
+*-keypair.json
+.env
+.DS_Store

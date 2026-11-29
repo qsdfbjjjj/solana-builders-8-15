@@ -1,0 +1,28 @@
+{
+  "cluster": "devnet",
+  "clmmProgram": "DRayAUgENGQBKVaX8owNhgzkEDyoHTGVEGHVJT1E9pfH",
+  "tokenA": "9YQWnoY1NdeXbBGHzdpX6KLXXBy86mLVheuCeK18oqCm",
+  "tokenB": "Cm8y13Y1Wwbv1ra55XexL3gKEVSCDQegs6XyyynAd2cr",
+  "poolId": "C4MNep1BFBWjwiX9xwop49bHhA5apdjJxEtDCDDCebPS",
+  "ammConfig": "CD4aJtX11cqTCAc83nxSPkkh5JW2yjD6uwHeovjqQ1qu",
+  "feeRate": 2500,
+  "tickSpacing": 60,
+  "priceNow": 1,
+  "range": [
+    0.85,
+    1.15
+  ],
+  "tickLower": -1680,
+  "tickUpper": 1440,
+  "positionNft": "CSgWZ9Z6Tbw2ZhV6wZHMeFfch6PxH9ti5H5CAhT64kNo",
+  "personalPosition": "G4eRgSdDw2Nf5fqQhJq2Zov4czETdyo7z117EpaJseWG",
+  "amountA": 100000,
+  "txPool": "3RqmsovvBxN8rqGdqB5UYQ4BBxKKqAndXN6EYngYo6FNvy6vLMp18CiemdbaC4nMuW4kTg8J4Hz3rKdb9SgaX8xo",
+  "txPosition": "38HT2eESNLE6TjmQLyE7FSFs1EyWH3arKRNMFnPG8etXVBVP55dmUsgXxXbBVXjJ9vTouvXKUN4jYcCRx43QDLjF",
+  "links": {
+    "pool": "https://explorer.solana.com/address/C4MNep1BFBWjwiX9xwop49bHhA5apdjJxEtDCDDCebPS?cluster=devnet",
+    "nft": "https://explorer.solana.com/address/CSgWZ9Z6Tbw2ZhV6wZHMeFfch6PxH9ti5H5CAhT64kNo?cluster=devnet",
+    "txPool": "https://explorer.solana.com/tx/3RqmsovvBxN8rqGdqB5UYQ4BBxKKqAndXN6EYngYo6FNvy6vLMp18CiemdbaC4nMuW4kTg8J4Hz3rKdb9SgaX8xo?cluster=devnet",
+    "txPosition": "https://explorer.solana.com/tx/38HT2eESNLE6TjmQLyE7FSFs1EyWH3arKRNMFnPG8etXVBVP55dmUsgXxXbBVXjJ9vTouvXKUN4jYcCRx43QDLjF?cluster=devnet"
+  }
+}

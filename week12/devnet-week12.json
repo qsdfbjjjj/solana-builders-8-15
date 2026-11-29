@@ -1,0 +1,15 @@
+{
+  "pool": "FuuV9v6RtCNKX2TpcSPAABxBb322RaxNkp6xrun17F2q",
+  "txDeposit1000": "https://explorer.solana.com/tx/489Ai6PTN65ZA41AGbtjzKhfPs7GHYok9hghwrqsLW2vN1vGbmKYvgRWVmEDAGcrRrN3u1Fokxgdz5SeCQJNjCtg?cluster=devnet",
+  "treasury": "DQ1qPXxEaupg1KL7kmnZWd2vyMt4hddvCS4AkPFeDJci",
+  "priceBefore": 1,
+  "expectedOut300": "299.1878",
+  "txSwapRejected": "https://explorer.solana.com/tx/43zvatbYLAU2uCt9ghuxc2TPtKtwp8HjXHmSr3ckg1LhZVoh2caP1LmMHhq4FBmJBSoDd5BtYz3zpgWFjcghvDZk?cluster=devnet",
+  "txSwap300": "https://explorer.solana.com/tx/2YxGWokVZ9EZvkchqq4NrGfGkUnTobTZ4SurT7oxbC78DWhaKKZHBBoDKAkCSsywPvTB2jjpLQdUVoz8jF4u9JHi?cluster=devnet",
+  "priceAfter": 0.9995843770610574,
+  "vaultAfterSwap": "A=1700.0000 B=299.1878",
+  "txSwapAllBtoA+sync": "https://explorer.solana.com/tx/4TqYhnBjG6NYaL4DvXbkwJu4i1qBg4DXyLFjD3sUoKEpZWV23xrWmz2ShQ5Aw2P4WXprvg251eBkaBsJD1JhQjQk?cluster=devnet",
+  "assetsAfterSync": "1998.5020 (было 1000.0000), deployed=false",
+  "txWithdrawAll": "https://explorer.solana.com/tx/4G8Vq3bCxufgW63rVJ4vr4JRiHkixBh15ZdjMLbJmSMNixMtwxk36i5c5G8QpsXyw7jcHUkmpi5uvCARpyn18yBq?cluster=devnet",
+  "userGotBack": "1998.5020"
+}

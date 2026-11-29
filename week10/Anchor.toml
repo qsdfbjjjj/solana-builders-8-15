@@ -1,0 +1,19 @@
+[toolchain]
+anchor_version = "1.1.2"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+lp_vault = "HKYpREVAF7cpu4N2n1bvrkGNu5KEYFp8KwPbCbveNucR"
+
+[programs.devnet]
+lp_vault = "HKYpREVAF7cpu4N2n1bvrkGNu5KEYFp8KwPbCbveNucR"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "npx mocha --import=tsx -t 1000000 tests/**/*.ts"
